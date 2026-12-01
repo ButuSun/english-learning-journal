@@ -72,4 +72,5 @@
   }
   new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   load();
+  window.setInterval(() => { if (!document.hidden) load(); }, 5 * 60 * 1000);
 })();
