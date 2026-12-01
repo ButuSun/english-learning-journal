@@ -57,6 +57,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible{outline:2p
 .grammar-page{width:min(980px,calc(100% - 30px));margin:16px auto 42px}
 </style>
 <link rel="stylesheet" href="shared/grammar-review.css">
+<link rel="stylesheet" href="shared/daily-bulletin.css">
 </head>
 <body>
 <nav class="main-tabs" data-copy-label="Journal navigation" aria-label="Journal navigation">
@@ -64,6 +65,13 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible{outline:2p
  <a id="grammarPageLink" href="#grammar" data-copy="Grammar Review">Grammar Review</a>
  <button class="language-toggle" type="button" data-language-toggle lang="zh-CN">中文</button>
 </nav>
+<section class="daily-bulletin" id="dailyBulletin" aria-label="Daily writing error bulletin">
+ <div class="bulletin-header">
+  <div><h2 class="bulletin-heading" data-copy="Daily error bulletin">Daily error bulletin</h2><p class="bulletin-description" data-copy="Short reviews based on mistakes from your own writing.">Short reviews based on mistakes from your own writing.</p></div>
+  <span class="bulletin-date" id="bulletinDate"></span>
+ </div>
+ <div class="bulletin-grid" id="bulletinGrid" aria-live="polite"></div>
+</section>
 <main class="workspace" id="calendarPage">
 <aside class="sidebar" data-copy-label="Practice dates" aria-label="Practice dates">
 <section class="calendar"><div class="calHead"><h2 id="month"></h2><div class="monthControl"><button id="prev" data-copy-label="Previous month" aria-label="Previous month">‹</button><button id="next" data-copy-label="Next month" aria-label="Next month">›</button></div></div><div class="grid" id="calendar"></div><div class="legend" data-copy-label="Calendar legend" aria-label="Calendar legend"><span class="legend-item"><span class="legend-swatch completed">✓</span><span data-copy="Completed">Completed</span></span><span class="legend-item"><span class="legend-swatch planned">P</span><span data-copy="Planned">Planned</span></span><span class="legend-item"><span class="legend-swatch selected">22</span><span data-copy="Selected">Selected</span></span></div></section>
@@ -3184,6 +3192,7 @@ renderEntry();
 showMainPage();
 if(/^\d{4}-\d{2}-\d{2}$/.test(initial)&&matchMedia('(max-width: 810px)').matches)select(selected,'calendar');
 </script>
+<script src="shared/daily-bulletin.js"></script>
 </body>
 </html>
 
