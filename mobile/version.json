@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "bundle": "18f93de3d9118daafee1940e51871cb2a04043c043b4db7b1e22a438e1f83010",
+  "bundle": "1da7e7c8800cbc08e7ea2d82f1595aa0484abfe67e95d314eb1e30c4efaaa12f",
   "minNativeVersion": 1,
   "apkVersionCode": 1,
   "apkUrl": "",
@@ -8,6 +8,6 @@
     "index.html": "f59a8a9f3c8ec1da0ede55c18f251fadf51e868cf91991d7acdb893e3dbabac0",
     "app.js": "ba18d14260d1ae5c4fec7eacd955659e25e23068c58290ee55cc931da9f77f6e",
     "style.css": "5a0aacd5b25f46fae124fccfc133f7de9c12cddc677a0d1ee265f1afb321e046",
-    "data.json": "cbdf91de7e3899d579de18281b2c2ab4e0d92b403c138cdbb78dd81e01cd454f"
+    "data.json": "8837ae59441c66f25cfde6a36c277eabd5dfda0e956081dc681f417b20087416"
   }
 }
