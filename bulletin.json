@@ -1,6 +1,5 @@
 {
-  "date": "2026-12-01",
-  "updatedAt": "2026-12-01T20:09:00+08:00",
+  "date": "2026-12-02",
   "sessions": {
     "morning": {
       "title": {
@@ -12,73 +11,22 @@
         "en": "Subject–verb agreement"
       },
       "headline": {
-        "zh": "动名词短语作主语，谓语用单数",
-        "en": "A gerund phrase takes a singular verb"
+        "zh": "一般现在时：第三人称单数主语的谓语动词加 -s 或 -es",
+        "en": "In the present simple, a third-person singular subject takes -s or -es"
       },
-      "wrong": "Making daily plans help me improve my learning efficiency.",
-      "correct": "Making daily plans helps me improve my learning efficiency.",
+      "wrong": "leisure time play",
+      "correct": "leisure time plays",
       "explanation": {
-        "zh": "Making daily plans 是动名词短语，整体作单数主语，所以谓语使用 helps。不要被 plans 的复数形式干扰。",
-        "en": "“Making daily plans” is a gerund phrase functioning as a singular subject, so use “helps.” Do not let the plural noun “plans” distract you."
+        "zh": "leisure time 是不可数名词短语，作主语时按单数处理。一般现在时中，实义动词 play 应变为 plays。",
+        "en": "Leisure time is an uncountable noun phrase and takes a singular verb. In the present simple, use plays rather than play."
       },
       "question": {
-        "zh": "Making daily plans ___ me improve my learning efficiency. (help / helps)",
-        "en": "Making daily plans ___ me improve my learning efficiency. (help / helps)"
+        "zh": "Regular exercise ___ (play) an important role in students' lives.",
+        "en": "Regular exercise ___ (play) an important role in students' lives."
       },
-      "answer": "helps",
-      "sourceDate": "2026-12-01"
-    },
-    "noon": {
-      "title": {
-        "zh": "午间小练",
-        "en": "Midday mini practice"
-      },
-      "focus": {
-        "zh": "介词后接动名词",
-        "en": "A preposition is followed by a gerund"
-      },
-      "headline": {
-        "zh": "about 是介词，后接 doing",
-        "en": "“About” is a preposition, so follow it with -ing"
-      },
-      "wrong": "is passionate about join in volunteer activities",
-      "correct": "is passionate about joining in volunteer activities",
-      "explanation": {
-        "zh": "be passionate about 中的 about 是介词，后接名词或动名词。类似结构：insist on learning、be interested in reading。",
-        "en": "In “be passionate about,” about is a preposition and is followed by a noun or gerund. Similar patterns include “insist on learning” and “be interested in reading.”"
-      },
-      "question": {
-        "zh": "I am passionate about ___ (read) English articles.",
-        "en": "I am passionate about ___ (read) English articles."
-      },
-      "answer": "reading",
-      "sourceDate": "2026-12-01"
-    },
-    "evening": {
-      "title": {
-        "zh": "晚间回顾",
-        "en": "Evening review"
-      },
-      "focus": {
-        "zh": "宾格与词性",
-        "en": "Object pronouns and word forms"
-      },
-      "headline": {
-        "zh": "help 后接宾格；skills 前用名词修饰",
-        "en": "Use an object pronoun after help; use a noun before “skills”"
-      },
-      "wrong": "helps he cultivate communicate skills",
-      "correct": "helps him cultivate communication skills",
-      "explanation": {
-        "zh": "help 是动词，后面用宾格 him 作宾语；communicate 是动词，communication 是名词，适合修饰 skills。",
-        "en": "“Help” is a verb and takes the object pronoun “him.” “Communicate” is a verb, while “communication” is the noun that modifies “skills.”"
-      },
-      "question": {
-        "zh": "Volunteering helps ___ develop good ___ skills. (he / him; communicate / communication)",
-        "en": "Volunteering helps ___ develop good ___ skills. (he / him; communicate / communication)"
-      },
-      "answer": "him; communication",
+      "answer": "plays",
       "sourceDate": "2026-12-01"
     }
-  }
+  },
+  "updatedAt": "2026-12-02T07:56:14+08:00"
 }
