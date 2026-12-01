@@ -1563,9 +1563,10 @@
         "【热身·工作与学习的平衡】\nWhen I prepare for a important examination, I like planing at first. Just like now, I do some plan for each day or each weak. But sometimes, I have to handle some work. I feel distrastful. Luckly, my leader told me to study and don't have to pay more intention on work. So, I can study on my work spare time. All in all, I think the most important thing of insist study is focus, which makes my inner peace.",
         "【主题词汇默写】\n时间管理：time management \n学习效率：study efficiency \n制定计划：make a plan\n充分利用时间：using time \n集中注意力：focus intention\n养成良好的习惯：cultivate a good habit",
         "【句型迁移】\n尽管工作很忙，我仍然坚持学习。\n我的答案：Although working hard, I still insist on learning.\n\n制定每日计划有助于提高学习效率。\n我的答案：Making daily plans help me upgrade learning efficiency.\n\n保持专注让我感到内心平静。\n我的答案：Staying focused makes me feel inner peace.",
-        "【图表作文第一段·三句专项】\n1. 总体描述：The pie chart illustrates the percentage of college students' leisure activities.\n2. 细节描述：To be specific, watching movies accounts for 40%, followed by doing sports at 25%.\n3. 引出主题：These figure reflects the fact that college student are more willing to relieve at their spare time."
+        "【图表作文第一段·三句专项】\n1. 总体描述：The pie chart illustrates the percentage of college students' leisure activities.\n2. 细节描述：To be specific, watching movies accounts for 40%, followed by doing sports at 25%.\n3. 引出主题：These figure reflects the fact that college student are more willing to relieve at their spare time.",
+        "【图表作文第二段·三句专项】\n1. Several factors may contribute to this phenomenon.\n2. First of all, watching movie is easy to participate in, because you can join with your friends.\n3. Moreover, after work and study, ,people need leisure time, which makes them to relax"
       ],
-      "revised": "【热身·修改稿】\nWhen I prepare for an important examination, I like to make plans first. Just like now, I make plans for each day or each week. But sometimes, I have to handle some work. I feel distracted. Luckily, my leader told me to study and not to pay too much attention to work. So, I can study during my spare time at work. All in all, I think the most important thing about continuing to study is staying focused, which gives me inner peace.\n\n【词汇默写·反馈】\ntime management（正确）；study efficiency（可接受，learning efficiency 更常用）；make a plan（正确）；using time → make full use of time；focus intention → focus one's attention / concentrate（intention 表示意图，attention 表示注意力）；cultivate a good habit（正确，develop good habits 也常见）。\n\n【句型迁移·修改稿】\n1. Although I am busy with work, I still insist on learning.\n2. Making daily plans helps me improve my learning efficiency.\n3. Staying focused makes me feel at peace.\n\n【图表作文第一段·修改稿】\n1. The bar chart illustrates the distribution of college students' leisure activities.\n2. To be specific, watching movies accounts for 40%, followed by doing sports at 25%.\n3. These figures reflect the fact that watching movies is the most popular leisure activity among college students.",
+      "revised": "【热身·修改稿】\nWhen I prepare for an important examination, I like to make plans first. Just like now, I make plans for each day or each week. But sometimes, I have to handle some work. I feel distracted. Luckily, my leader told me to study and not to pay too much attention to work. So, I can study during my spare time at work. All in all, I think the most important thing about continuing to study is staying focused, which gives me inner peace.\n\n【词汇默写·反馈】\ntime management（正确）；study efficiency（可接受，learning efficiency 更常用）；make a plan（正确）；using time → make full use of time；focus intention → focus one's attention / concentrate（intention 表示意图，attention 表示注意力）；cultivate a good habit（正确，develop good habits 也常见）。\n\n【句型迁移·修改稿】\n1. Although I am busy with work, I still insist on learning.\n2. Making daily plans helps me improve my learning efficiency.\n3. Staying focused makes me feel at peace.\n\n【图表作文第一段·修改稿】\n1. The bar chart illustrates the distribution of college students' leisure activities.\n2. To be specific, watching movies accounts for 40%, followed by doing sports at 25%.\n3. These figures reflect the fact that watching movies is the most popular leisure activity among college students.\n\n【图表作文第二段·修改稿】\n1. Several factors may contribute to this phenomenon.\n2. First of all, watching movies is a popular activity because people can enjoy it with their friends.\n3. Moreover, after work or study, people need leisure time, which helps them relax.",
       "grammar": [
         [
           "冠词",
@@ -1644,6 +1645,42 @@
           "The pie chart illustrates... / more willing to relax",
           "The bar chart illustrates... / watching movies is the most popular activity",
           "本次练习题为柱状图；数据能支持最受欢迎活动，不能直接证明大学生比以前更愿意放松。"
+        ],
+        [
+          "名词单复数",
+          "watching movie",
+          "watching movies",
+          "泛指看电影这类活动，通常用复数 movies。"
+        ],
+        [
+          "动词搭配",
+          "watching movies is easy to participate in",
+          "It is easy to watch movies with your friends / watching movies is a popular activity",
+          "participate in 的参与者通常是人；原句主语与 participate in 搭配不自然。"
+        ],
+        [
+          "动词搭配",
+          "join with your friends",
+          "enjoy it with your friends / join your friends",
+          "join someone 通常不加 with；表达一起看电影可用 enjoy it with friends。"
+        ],
+        [
+          "标点",
+          "after work and study, ,people",
+          "after work or study, people",
+          "删除多余逗号；此处 or 更适合表达工作或学习之后。"
+        ],
+        [
+          "使役结构",
+          "makes them to relax",
+          "makes them relax",
+          "make + 宾语 + 动词原形，不加 to。"
+        ],
+        [
+          "动词搭配",
+          "which makes them to relax",
+          "which helps them relax",
+          "help + 宾语 + 动词原形；更自然地表达休闲时间帮助人们放松。"
         ]
       ],
       "studyNotes": {
@@ -1691,6 +1728,21 @@
                 "name": "图表作文第一段的三句结构",
                 "template": "Overall description → Specific data → Main finding",
                 "note": "第1句准确说明图表类型；第2句保留关键比例；第3句概括数据直接支持的事实，而不夸大因果。"
+              }
+            ]
+          },
+          {
+            "title": "图表作文第二段·三句专项",
+            "items": [
+              {
+                "name": "原始练习",
+                "template": "【图表作文第二段·三句专项】\n1. Several factors may contribute to this phenomenon.\n2. First of all, watching movie is easy to participate in, because you can join with your friends.\n3. Moreover, after work and study, ,people need leisure time, which makes them to relax",
+                "note": "三句结构：总起原因；原因一强调看电影可与朋友一起，体现社交与便利；原因二强调工作或学习后需要休闲，体现放松需求。"
+              },
+              {
+                "name": "逻辑评价",
+                "template": "原因一：活动自身的吸引力（社交属性、参与便利）。\n原因二：人们的实际需求（工作学习后休息、缓解压力）。",
+                "note": "两个原因有实质区别：一个从活动特点解释，一个从参与者需求解释。原因二可进一步展开为工作学习消耗精力→需要休息→休闲帮助恢复精力。"
               }
             ]
           }
