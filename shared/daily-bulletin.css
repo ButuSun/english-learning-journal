@@ -1,0 +1,25 @@
+.daily-bulletin{width:min(1150px,calc(100% - 30px));margin:14px auto 0;padding:18px;border:1px solid var(--line);border-radius:6px;background:var(--paper);box-shadow:0 3px 12px #24372c12}
+.daily-bulletin+.workspace{margin-top:14px}
+.bulletin-header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:14px}
+.bulletin-heading{margin:0;font-size:1.08rem;letter-spacing:.02em}
+.bulletin-description{margin:3px 0 0;color:var(--muted);font-size:.82rem}
+.bulletin-date{flex:none;color:var(--muted);font-size:.78rem}
+.bulletin-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.bulletin-card{min-width:0;padding:14px;border:1px solid var(--line);border-radius:6px;background:#f8f8f1}
+.bulletin-card-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.bulletin-slot{font-size:.78rem;color:var(--green);font-weight:750;letter-spacing:.04em}
+.bulletin-focus{font-size:.72rem;color:var(--muted);padding:2px 7px;border:1px solid var(--line);border-radius:20px}
+.bulletin-card h3{font-size:.94rem;line-height:1.45;margin:0 0 10px}
+.bulletin-line{display:grid;gap:3px;margin:8px 0;font-size:.83rem;overflow-wrap:anywhere}
+.bulletin-line-label{font-size:.7rem;color:var(--muted)}
+.bulletin-wrong{color:#875b50;text-decoration:line-through;text-decoration-thickness:1px}
+.bulletin-correct{color:var(--green);font-weight:700}
+.bulletin-explanation{margin:10px 0 0;font-size:.8rem;color:var(--muted);line-height:1.55}
+.bulletin-practice{margin-top:10px;padding-top:9px;border-top:1px solid var(--line);font-size:.8rem}
+.bulletin-practice summary{cursor:pointer;color:var(--green);font-weight:650}
+.bulletin-practice p{margin:7px 0 0;overflow-wrap:anywhere}
+.bulletin-answer{color:var(--green);font-weight:700}
+.bulletin-pending{color:var(--muted);font-size:.82rem;margin:8px 0 2px}
+.bulletin-source{font-size:.68rem;color:#788478;margin-top:9px}
+@media(max-width:760px){.daily-bulletin{padding:14px}.bulletin-grid{grid-template-columns:1fr}.bulletin-card{padding:13px}.bulletin-header{gap:8px}.bulletin-date{font-size:.7rem}.daily-bulletin+.workspace{margin-top:12px}}
+@media(min-width:761px) and (max-width:980px){.bulletin-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bulletin-card:last-child:nth-child(odd){grid-column:1/-1}}
