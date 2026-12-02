@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "sessions": {
     "morning": {
       "title": {
@@ -11,74 +11,22 @@
         "en": "Subject–verb agreement"
       },
       "headline": {
-        "zh": "一般现在时：第三人称单数主语的谓语动词加 -s 或 -es",
-        "en": "In the present simple, a third-person singular subject takes -s or -es"
+        "zh": "定语从句的谓语要与先行词保持一致",
+        "en": "A relative clause verb agrees with its antecedent"
       },
-      "wrong": "leisure time play",
-      "correct": "leisure time plays",
+      "wrong": "factors that contributes",
+      "correct": "factors that contribute",
       "explanation": {
-        "zh": "leisure time 是不可数名词短语，作主语时按单数处理。一般现在时中，实义动词 play 应变为 plays。",
-        "en": "Leisure time is an uncountable noun phrase and takes a singular verb. In the present simple, use plays rather than play."
+        "zh": "that 指代复数名词 factors，并在从句中作主语，因此一般现在时使用 contribute，而不是 contributes。",
+        "en": "That refers to the plural noun factors and acts as the subject of the relative clause, so use contribute, not contributes."
       },
       "question": {
-        "zh": "Regular exercise ___ (play) an important role in students' lives.",
-        "en": "Regular exercise ___ (play) an important role in students' lives."
+        "zh": "There are several reasons that ___ (explain) this phenomenon.",
+        "en": "There are several reasons that ___ (explain) this phenomenon."
       },
-      "answer": "plays",
-      "sourceDate": "2026-12-01"
-    },
-    "noon": {
-      "title": {
-        "zh": "午间小练",
-        "en": "Midday mini practice"
-      },
-      "focus": {
-        "zh": "名词单复数",
-        "en": "Singular and plural nouns"
-      },
-      "headline": {
-        "zh": "泛指多个人各自的生活时，life 用复数 lives",
-        "en": "Use lives when referring to the individual lives of multiple people"
-      },
-      "wrong": "college students' life",
-      "correct": "college students' lives",
-      "explanation": {
-        "zh": "life 表示个人的生活时是可数名词。这里指多名大学生各自的生活，使用复数 lives。11月24日、26日及12月1日均有类似错误。",
-        "en": "Life is countable when referring to an individual's life. Use lives for the individual lives of multiple students. Similar errors appear on November 24, 26 and December 1."
-      },
-      "question": {
-        "zh": "Reading can enrich students' ___ (life).",
-        "en": "Reading can enrich students' ___ (life)."
-      },
-      "answer": "lives",
-      "sourceDate": "2026-12-01"
-    },
-    "evening": {
-      "title": {
-        "zh": "晚间回顾",
-        "en": "Evening review"
-      },
-      "focus": {
-        "zh": "动词搭配与宾格",
-        "en": "Verb patterns and object pronouns"
-      },
-      "headline": {
-        "zh": "help + 宾格 + 动词原形",
-        "en": "Help + object pronoun + bare infinitive"
-      },
-      "wrong": "helps he cultivate",
-      "correct": "helps him cultivate",
-      "explanation": {
-        "zh": "help 后的人称代词作宾语，he 应改为 him；随后可直接接动词原形 cultivate。11月19日也出现过 helps our to study better 的宾格错误。",
-        "en": "Use the object pronoun him rather than he after help. The bare infinitive cultivate can follow it. A similar object-pronoun error occurred on November 19."
-      },
-      "question": {
-        "zh": "Regular reading helps ___ (we) improve our writing skills.",
-        "en": "Regular reading helps ___ (we) improve our writing skills."
-      },
-      "answer": "us",
-      "sourceDate": "2026-12-01"
+      "answer": "explain",
+      "sourceDate": "2026-11-26"
     }
   },
-  "updatedAt": "2026-12-02T19:03:58+08:00"
+  "updatedAt": "2026-12-03T07:56:05+08:00"
 }
