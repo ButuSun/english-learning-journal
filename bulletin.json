@@ -26,7 +26,33 @@
       },
       "answer": "plays",
       "sourceDate": "2026-12-01"
+    },
+    "noon": {
+      "title": {
+        "zh": "午间小练",
+        "en": "Midday mini practice"
+      },
+      "focus": {
+        "zh": "名词单复数",
+        "en": "Singular and plural nouns"
+      },
+      "headline": {
+        "zh": "泛指多个人各自的生活时，life 用复数 lives",
+        "en": "Use lives when referring to the individual lives of multiple people"
+      },
+      "wrong": "college students' life",
+      "correct": "college students' lives",
+      "explanation": {
+        "zh": "life 表示个人的生活时是可数名词。这里指多名大学生各自的生活，使用复数 lives。11月24日、26日及12月1日均有类似错误。",
+        "en": "Life is countable when referring to an individual's life. Use lives for the individual lives of multiple students. Similar errors appear on November 24, 26 and December 1."
+      },
+      "question": {
+        "zh": "Reading can enrich students' ___ (life).",
+        "en": "Reading can enrich students' ___ (life)."
+      },
+      "answer": "lives",
+      "sourceDate": "2026-12-01"
     }
   },
-  "updatedAt": "2026-12-02T07:56:14+08:00"
+  "updatedAt": "2026-12-02T12:03:24+08:00"
 }
