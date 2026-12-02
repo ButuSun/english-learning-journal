@@ -52,7 +52,33 @@
       },
       "answer": "lives",
       "sourceDate": "2026-12-01"
+    },
+    "evening": {
+      "title": {
+        "zh": "晚间回顾",
+        "en": "Evening review"
+      },
+      "focus": {
+        "zh": "动词搭配与宾格",
+        "en": "Verb patterns and object pronouns"
+      },
+      "headline": {
+        "zh": "help + 宾格 + 动词原形",
+        "en": "Help + object pronoun + bare infinitive"
+      },
+      "wrong": "helps he cultivate",
+      "correct": "helps him cultivate",
+      "explanation": {
+        "zh": "help 后的人称代词作宾语，he 应改为 him；随后可直接接动词原形 cultivate。11月19日也出现过 helps our to study better 的宾格错误。",
+        "en": "Use the object pronoun him rather than he after help. The bare infinitive cultivate can follow it. A similar object-pronoun error occurred on November 19."
+      },
+      "question": {
+        "zh": "Regular reading helps ___ (we) improve our writing skills.",
+        "en": "Regular reading helps ___ (we) improve our writing skills."
+      },
+      "answer": "us",
+      "sourceDate": "2026-12-01"
     }
   },
-  "updatedAt": "2026-12-02T12:03:24+08:00"
+  "updatedAt": "2026-12-02T19:03:58+08:00"
 }
