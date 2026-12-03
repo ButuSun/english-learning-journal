@@ -26,7 +26,33 @@
       },
       "answer": "explain",
       "sourceDate": "2026-11-26"
+    },
+    "noon": {
+      "title": {
+        "zh": "午间小练",
+        "en": "Midday mini practice"
+      },
+      "focus": {
+        "zh": "冠词与拼写",
+        "en": "Articles and spelling"
+      },
+      "headline": {
+        "zh": "awareness 前用 an，注意正确拼写",
+        "en": "Use an before awareness and check its spelling"
+      },
+      "wrong": "a awerness",
+      "correct": "an awareness",
+      "explanation": {
+        "zh": "awareness 以元音音素开头；在 cultivate an awareness of 结构中使用 an。注意 awareness 的拼写。11月20日、22日也出现过 awerness，12月1日还出现过 a important examination。",
+        "en": "Awareness begins with a vowel sound. Use an in cultivate an awareness of, and check the spelling. Similar spelling and article errors occurred in earlier exercises."
+      },
+      "question": {
+        "zh": "Schools should help students develop ___ awareness of environmental protection. (a / an)",
+        "en": "Schools should help students develop ___ awareness of environmental protection. (a / an)"
+      },
+      "answer": "an",
+      "sourceDate": "2026-12-03"
     }
   },
-  "updatedAt": "2026-12-03T07:56:05+08:00"
+  "updatedAt": "2026-12-03T11:56:44+08:00"
 }
