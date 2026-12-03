@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "sessions": {
     "morning": {
       "title": {
@@ -11,74 +11,22 @@
         "en": "Subject–verb agreement"
       },
       "headline": {
-        "zh": "定语从句的谓语要与先行词保持一致",
-        "en": "A relative clause verb agrees with its antecedent"
+        "zh": "动名词短语作主语，谓语通常用单数",
+        "en": "A gerund phrase as subject normally takes a singular verb"
       },
-      "wrong": "factors that contributes",
-      "correct": "factors that contribute",
+      "wrong": "watching movies account for 40%",
+      "correct": "watching movies accounts for 40%",
       "explanation": {
-        "zh": "that 指代复数名词 factors，并在从句中作主语，因此一般现在时使用 contribute，而不是 contributes。",
-        "en": "That refers to the plural noun factors and acts as the subject of the relative clause, so use contribute, not contributes."
+        "zh": "watching movies 整体表示一项活动，作单数主语。不要被 movies 的复数形式干扰。12月1日 Making daily plans help me 也出现了同类错误。",
+        "en": "Watching movies denotes one activity and takes a singular verb. Do not let the plural noun movies distract you. The same error occurred in Making daily plans help me on December 1."
       },
       "question": {
-        "zh": "There are several reasons that ___ (explain) this phenomenon.",
-        "en": "There are several reasons that ___ (explain) this phenomenon."
+        "zh": "Reading English articles ___ (help) students improve their writing.",
+        "en": "Reading English articles ___ (help) students improve their writing."
       },
-      "answer": "explain",
-      "sourceDate": "2026-11-26"
-    },
-    "noon": {
-      "title": {
-        "zh": "午间小练",
-        "en": "Midday mini practice"
-      },
-      "focus": {
-        "zh": "冠词与拼写",
-        "en": "Articles and spelling"
-      },
-      "headline": {
-        "zh": "awareness 前用 an，注意正确拼写",
-        "en": "Use an before awareness and check its spelling"
-      },
-      "wrong": "a awerness",
-      "correct": "an awareness",
-      "explanation": {
-        "zh": "awareness 以元音音素开头；在 cultivate an awareness of 结构中使用 an。注意 awareness 的拼写。11月20日、22日也出现过 awerness，12月1日还出现过 a important examination。",
-        "en": "Awareness begins with a vowel sound. Use an in cultivate an awareness of, and check the spelling. Similar spelling and article errors occurred in earlier exercises."
-      },
-      "question": {
-        "zh": "Schools should help students develop ___ awareness of environmental protection. (a / an)",
-        "en": "Schools should help students develop ___ awareness of environmental protection. (a / an)"
-      },
-      "answer": "an",
-      "sourceDate": "2026-12-03"
-    },
-    "evening": {
-      "title": {
-        "zh": "晚间回顾",
-        "en": "Evening review"
-      },
-      "focus": {
-        "zh": "拼写",
-        "en": "Spelling"
-      },
-      "headline": {
-        "zh": "效率：efficiency，注意中间的 i",
-        "en": "Spell efficiency with the medial i"
-      },
-      "wrong": "efficency",
-      "correct": "efficiency",
-      "explanation": {
-        "zh": "efficiency 意为效率，拼写为 e-f-f-i-c-i-e-n-c-y。结合 efficient（高效的）记忆；提高学习效率用 improve learning efficiency。",
-        "en": "Spell efficiency e-f-f-i-c-i-e-n-c-y. Remember the related adjective efficient and the phrase improve learning efficiency."
-      },
-      "question": {
-        "zh": "Making a study plan can improve learning ___ (效率，默写单词).",
-        "en": "Making a study plan can improve learning ___ (spell the noun meaning the quality of being efficient)."
-      },
-      "answer": "efficiency",
-      "sourceDate": "2026-12-03"
+      "answer": "helps",
+      "sourceDate": "2026-11-24"
     }
   },
-  "updatedAt": "2026-12-03T18:55:17+08:00"
+  "updatedAt": "2026-12-04T07:55:59+08:00"
 }
