@@ -52,7 +52,33 @@
       },
       "answer": "an",
       "sourceDate": "2026-12-03"
+    },
+    "evening": {
+      "title": {
+        "zh": "晚间回顾",
+        "en": "Evening review"
+      },
+      "focus": {
+        "zh": "拼写",
+        "en": "Spelling"
+      },
+      "headline": {
+        "zh": "效率：efficiency，注意中间的 i",
+        "en": "Spell efficiency with the medial i"
+      },
+      "wrong": "efficency",
+      "correct": "efficiency",
+      "explanation": {
+        "zh": "efficiency 意为效率，拼写为 e-f-f-i-c-i-e-n-c-y。结合 efficient（高效的）记忆；提高学习效率用 improve learning efficiency。",
+        "en": "Spell efficiency e-f-f-i-c-i-e-n-c-y. Remember the related adjective efficient and the phrase improve learning efficiency."
+      },
+      "question": {
+        "zh": "Making a study plan can improve learning ___ (效率，默写单词).",
+        "en": "Making a study plan can improve learning ___ (spell the noun meaning the quality of being efficient)."
+      },
+      "answer": "efficiency",
+      "sourceDate": "2026-12-03"
     }
   },
-  "updatedAt": "2026-12-03T11:56:44+08:00"
+  "updatedAt": "2026-12-03T18:55:17+08:00"
 }
