@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "sessions": {
     "morning": {
       "title": {
@@ -7,78 +7,26 @@
         "en": "Morning review"
       },
       "focus": {
-        "zh": "主谓一致",
-        "en": "Subject–verb agreement"
+        "zh": "名词单复数",
+        "en": "Noun number"
       },
       "headline": {
-        "zh": "动名词短语作主语，谓语通常用单数",
-        "en": "A gerund phrase as subject normally takes a singular verb"
+        "zh": "泛指大学生群体时使用复数 students",
+        "en": "Use plural students when referring to students generally"
       },
-      "wrong": "watching movies account for 40%",
-      "correct": "watching movies accounts for 40%",
+      "wrong": "college student are",
+      "correct": "college students are",
       "explanation": {
-        "zh": "watching movies 整体表示一项活动，作单数主语。不要被 movies 的复数形式干扰。12月1日 Making daily plans help me 也出现了同类错误。",
-        "en": "Watching movies denotes one activity and takes a singular verb. Do not let the plural noun movies distract you. The same error occurred in Making daily plans help me on December 1."
+        "zh": "student 是可数名词；泛指大学生群体时使用复数 students，与 are 保持一致。11月22日也有 college student 的同类错误。",
+        "en": "Student is countable. Use the plural students when referring to college students generally, in agreement with are. A similar error occurred on November 22."
       },
       "question": {
-        "zh": "Reading English articles ___ (help) students improve their writing.",
-        "en": "Reading English articles ___ (help) students improve their writing."
+        "zh": "Many college ___ (student) prefer outdoor exercise.",
+        "en": "Many college ___ (student) prefer outdoor exercise."
       },
-      "answer": "helps",
-      "sourceDate": "2026-11-24"
-    },
-    "noon": {
-      "title": {
-        "zh": "午间小练",
-        "en": "Midday mini practice"
-      },
-      "focus": {
-        "zh": "固定搭配与介词",
-        "en": "Collocations and prepositions"
-      },
-      "headline": {
-        "zh": "期待回复用 look forward to，不用 look for",
-        "en": "Use look forward to, not look for, to express anticipation"
-      },
-      "wrong": "I'm looking for your reply",
-      "correct": "I'm looking forward to your reply",
-      "explanation": {
-        "zh": "look for 表示寻找；look forward to 表示期待，其中 to 是介词，后接名词或动名词。11月25日和27日均出现这一错误。",
-        "en": "Look for means search for; look forward to expresses anticipation. Here to is a preposition followed by a noun or gerund. This error occurred on November 25 and 27."
-      },
-      "question": {
-        "zh": "I look forward to ___ (hear) from you.",
-        "en": "I look forward to ___ (hear) from you."
-      },
-      "answer": "hearing",
-      "sourceDate": "2026-11-27"
-    },
-    "evening": {
-      "title": {
-        "zh": "晚间回顾",
-        "en": "Evening review"
-      },
-      "focus": {
-        "zh": "冠词与元音音素",
-        "en": "Articles and vowel sounds"
-      },
-      "headline": {
-        "zh": "a/an 取决于后面单词的首个音素",
-        "en": "Choose a or an according to the following sound"
-      },
-      "wrong": "a awerness",
-      "correct": "an awareness",
-      "explanation": {
-        "zh": "awareness 以元音音素开头，此处用 an；拼写为 aware + ness。11月23日 a honor 和12月1日 a important examination 也出现过同类冠词错误。",
-        "en": "Awareness begins with a vowel sound, so use an here. Spell it aware + ness. Similar article errors occurred on November 23 and December 1."
-      },
-      "question": {
-        "zh": "Developing good habits is ___ effective way to improve learning efficiency. (a/an)",
-        "en": "Developing good habits is ___ effective way to improve learning efficiency. (a/an)"
-      },
-      "answer": "an",
-      "sourceDate": "2026-12-03"
+      "answer": "students",
+      "sourceDate": "2026-12-01"
     }
   },
-  "updatedAt": "2026-12-04T19:01:03+08:00"
+  "updatedAt": "2026-12-05T07:55:15+08:00"
 }
