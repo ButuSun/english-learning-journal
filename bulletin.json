@@ -52,7 +52,33 @@
       },
       "answer": "hearing",
       "sourceDate": "2026-11-27"
+    },
+    "evening": {
+      "title": {
+        "zh": "晚间回顾",
+        "en": "Evening review"
+      },
+      "focus": {
+        "zh": "冠词与元音音素",
+        "en": "Articles and vowel sounds"
+      },
+      "headline": {
+        "zh": "a/an 取决于后面单词的首个音素",
+        "en": "Choose a or an according to the following sound"
+      },
+      "wrong": "a awerness",
+      "correct": "an awareness",
+      "explanation": {
+        "zh": "awareness 以元音音素开头，此处用 an；拼写为 aware + ness。11月23日 a honor 和12月1日 a important examination 也出现过同类冠词错误。",
+        "en": "Awareness begins with a vowel sound, so use an here. Spell it aware + ness. Similar article errors occurred on November 23 and December 1."
+      },
+      "question": {
+        "zh": "Developing good habits is ___ effective way to improve learning efficiency. (a/an)",
+        "en": "Developing good habits is ___ effective way to improve learning efficiency. (a/an)"
+      },
+      "answer": "an",
+      "sourceDate": "2026-12-03"
     }
   },
-  "updatedAt": "2026-12-04T12:03:50+08:00"
+  "updatedAt": "2026-12-04T19:01:03+08:00"
 }
