@@ -26,7 +26,33 @@
       },
       "answer": "helps",
       "sourceDate": "2026-11-24"
+    },
+    "noon": {
+      "title": {
+        "zh": "午间小练",
+        "en": "Midday mini practice"
+      },
+      "focus": {
+        "zh": "固定搭配与介词",
+        "en": "Collocations and prepositions"
+      },
+      "headline": {
+        "zh": "期待回复用 look forward to，不用 look for",
+        "en": "Use look forward to, not look for, to express anticipation"
+      },
+      "wrong": "I'm looking for your reply",
+      "correct": "I'm looking forward to your reply",
+      "explanation": {
+        "zh": "look for 表示寻找；look forward to 表示期待，其中 to 是介词，后接名词或动名词。11月25日和27日均出现这一错误。",
+        "en": "Look for means search for; look forward to expresses anticipation. Here to is a preposition followed by a noun or gerund. This error occurred on November 25 and 27."
+      },
+      "question": {
+        "zh": "I look forward to ___ (hear) from you.",
+        "en": "I look forward to ___ (hear) from you."
+      },
+      "answer": "hearing",
+      "sourceDate": "2026-11-27"
     }
   },
-  "updatedAt": "2026-12-04T07:55:59+08:00"
+  "updatedAt": "2026-12-04T12:03:50+08:00"
 }
