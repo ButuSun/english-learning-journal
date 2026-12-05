@@ -26,7 +26,33 @@
       },
       "answer": "students",
       "sourceDate": "2026-12-01"
+    },
+    "noon": {
+      "title": {
+        "zh": "午间小练",
+        "en": "Midday practice"
+      },
+      "focus": {
+        "zh": "非谓语动词与介词搭配",
+        "en": "Gerunds after prepositions"
+      },
+      "headline": {
+        "zh": "介词 about 后接动词时使用 -ing 形式。",
+        "en": "Use the -ing form of a verb after the preposition about."
+      },
+      "wrong": "passionate about join in",
+      "correct": "passionate about joining in",
+      "explanation": {
+        "zh": "be passionate about 表示热衷于；about 是介词，后接名词或动名词。",
+        "en": "Be passionate about expresses enthusiasm; about is a preposition followed by a noun or gerund."
+      },
+      "question": {
+        "zh": "Many students are passionate about ___ (take) part in volunteer activities.（许多学生热衷于参加志愿活动。）",
+        "en": "Many students are passionate about ___ (take) part in volunteer activities."
+      },
+      "answer": "taking",
+      "sourceDate": "2026-12-01"
     }
   },
-  "updatedAt": "2026-12-05T07:55:15+08:00"
+  "updatedAt": "2026-12-05T12:04:14+08:00"
 }
