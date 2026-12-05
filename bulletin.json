@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "sessions": {
     "morning": {
       "title": {
@@ -11,48 +11,22 @@
         "en": "Noun number"
       },
       "headline": {
-        "zh": "泛指大学生群体时使用复数 students",
-        "en": "Use plural students when referring to students generally"
+        "zh": "these 后接可数名词复数，复数主语的谓语也要保持一致。",
+        "en": "Use plural countable nouns after these and match the verb to the plural subject."
       },
-      "wrong": "college student are",
-      "correct": "college students are",
+      "wrong": "These figure reflects",
+      "correct": "These figures reflect",
       "explanation": {
-        "zh": "student 是可数名词；泛指大学生群体时使用复数 students，与 are 保持一致。11月22日也有 college student 的同类错误。",
-        "en": "Student is countable. Use the plural students when referring to college students generally, in agreement with are. A similar error occurred on November 22."
+        "zh": "these 后接复数 figures；一般现在时中复数主语的谓语用 reflect，而不是 reflects。",
+        "en": "These requires the plural figures. In the simple present, the plural subject takes reflect, not reflects."
       },
       "question": {
-        "zh": "Many college ___ (student) prefer outdoor exercise.",
-        "en": "Many college ___ (student) prefer outdoor exercise."
+        "zh": "填空：These ___ (number) ___ (show) a clear trend.（这些数字显示出明显趋势。）",
+        "en": "Fill in the blanks: These ___ (number) ___ (show) a clear trend."
       },
-      "answer": "students",
-      "sourceDate": "2026-12-01"
-    },
-    "noon": {
-      "title": {
-        "zh": "午间小练",
-        "en": "Midday practice"
-      },
-      "focus": {
-        "zh": "非谓语动词与介词搭配",
-        "en": "Gerunds after prepositions"
-      },
-      "headline": {
-        "zh": "介词 about 后接动词时使用 -ing 形式。",
-        "en": "Use the -ing form of a verb after the preposition about."
-      },
-      "wrong": "passionate about join in",
-      "correct": "passionate about joining in",
-      "explanation": {
-        "zh": "be passionate about 表示热衷于；about 是介词，后接名词或动名词。",
-        "en": "Be passionate about expresses enthusiasm; about is a preposition followed by a noun or gerund."
-      },
-      "question": {
-        "zh": "Many students are passionate about ___ (take) part in volunteer activities.（许多学生热衷于参加志愿活动。）",
-        "en": "Many students are passionate about ___ (take) part in volunteer activities."
-      },
-      "answer": "taking",
+      "answer": "numbers; show",
       "sourceDate": "2026-12-01"
     }
   },
-  "updatedAt": "2026-12-05T12:04:14+08:00"
+  "updatedAt": "2026-12-06T07:55:45+08:00"
 }
