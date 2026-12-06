@@ -26,7 +26,33 @@
       },
       "answer": "numbers; show",
       "sourceDate": "2026-12-01"
+    },
+    "noon": {
+      "title": {
+        "zh": "午间小练",
+        "en": "Midday practice"
+      },
+      "focus": {
+        "zh": "被动语态与过去分词",
+        "en": "Passive voice and past participles"
+      },
+      "headline": {
+        "zh": "被动语态用 be + 过去分词，hold 的过去分词是 held。",
+        "en": "Use be + past participle in the passive voice; the past participle of hold is held."
+      },
+      "wrong": "which is hold by my university",
+      "correct": "which is held by my university",
+      "explanation": {
+        "zh": "11月25日邀请信中三次将被动语态的 held 写成 hold。is、has been、will be 后构成被动语态时，均使用过去分词 held。",
+        "en": "In the November 25 invitation, hold was used instead of held three times in passive constructions. Use held after is, has been, or will be in the passive voice."
+      },
+      "question": {
+        "zh": "填空：The lecture will be ___ (hold) next Friday.（讲座将于下周五举行。）",
+        "en": "Fill in the blank: The lecture will be ___ (hold) next Friday."
+      },
+      "answer": "held",
+      "sourceDate": "2026-11-25"
     }
   },
-  "updatedAt": "2026-12-06T07:55:45+08:00"
+  "updatedAt": "2026-12-06T11:55:35+08:00"
 }
